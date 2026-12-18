@@ -10,11 +10,11 @@
     ],
     "values": [
       0,
-      4,
-      16,
-      8,
+      6,
+      17,
+      9,
       7,
-      15
+      16
     ]
   },
   "seasonEvolution": {
@@ -36,8 +36,8 @@
       0,
       5,
       4,
-      0,
-      0,
+      3,
+      2,
       0,
       0,
       0,
@@ -62,8 +62,8 @@
       0,
       5,
       4,
-      0,
-      0,
+      3,
+      2,
       0,
       0,
       0,
@@ -86,7 +86,7 @@
     ]
   },
   "impactNumerique": {
-    "instaFollowers": 924,
+    "instaFollowers": 944,
     "instaLikes": 209,
     "instaReach": 32091,
     "tiktokViews": 69700,
